@@ -15,7 +15,7 @@
 7. Наслаждаемся
 ## Если нужно обновить ваш форкнутый проект из основого репозитория
 Делаем нехитрую последовательность действий, в папке с репозиторием последовательно делаем
-1. `git remote add upstream https://github.com/hieveryone1/dm-colloq.git`
+1. `git remote add upstream https://github.com/iWasBornInUSSR/dmJS_colloc`
 2. `git fetch upstream`
 3. `git checkout master`
 4. `git merge upstream/master`
